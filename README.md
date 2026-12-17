@@ -51,3 +51,9 @@ npm run test:browser
 ```
 
 La prueba de navegador admite `PORTADA_URL` para apuntar al sitio público y `PORTADA_EVIDENCE` para guardar capturas.
+
+## Luz del partido y alrededores
+
+El simulador calcula la posición solar con SunCalc y la hora civil de Chile. Su eje de cancha utiliza una orientación cartográfica aproximada de 8,4° respecto al norte geográfico. La exposición individual cruza la geometría de la escena a la altura de ojos. Dos proyectores de referencia aportan sombras y el resto completa la cobertura visual. La intensidad es ilustrativa. [Cancha en OpenStreetMap](https://www.openstreetmap.org/way/545118556).
+
+El borde de avenida Estadio distingue la calzada, el ensanche de vereda y la transición de altura hacia la explanada. El terreno conserva su relación rehundida con el acceso. [Planimetría de La Portada](https://aph.mop.gob.cl/planimetria/estadio-la-portada-de-la-serena-14/).
