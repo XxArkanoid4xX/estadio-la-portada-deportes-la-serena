@@ -30,6 +30,17 @@ export function buildCity() {
   group.add(new T.Mesh(landscape,new T.MeshStandardMaterial({vertexColors:true,roughness:1})));
   const y=STREET;
   paving.box([-96,y,0],[40,.19,235],'#706764');
+  paving.box([-109.0,y+.02,0],[4.7,.18,140],'#b8ad9f');
+  // Gradual transition between Avenida Estadio and the western forecourt.
+  for (let step=0;step<5;step++) {
+    const x=-106 + step*2.8;
+    paving.box([x,y+.03+step*.055,0],[3.2,.17,25.5],'#b9ac9d');
+    details.box([x,y+.12+step*.055,12.6],[2.8,.09,.34],'#a0988e');
+  }
+  for (const z of [-11.75,11.75]) {
+    details.box([-103,y+.62,z],[.15,1.24,.15],'#686b65');
+    details.box([-102.84,y+1.01,z],[.48,.35,.24],'#94928a');
+  }
   for(const x of [-118.5,87.9]){
     paving.box([x,y-.018,0],[10.9,.10,410],'#615f5c');
     for(const dx of [-7,7])paving.box([x+dx,y+.055,0],[2.9,.19,410],'#c3b7a3');
